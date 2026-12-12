@@ -1,0 +1,188 @@
+/* @font-face {
+	font-family: "boldonse";
+	src: url("./fonts/boldonse.ttf") format("truetype");
+	font-weight: normal;
+	font-style: normal;
+} */
+
+*,
+*::before,
+*::after {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* fonts */
+.boldonse-regular {
+	font-family: "Boldonse", system-ui, sans-serif;
+	font-weight: 400;
+	font-style: normal;
+}
+
+/* body */
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	background-color: #d3a99e;
+	color: #121212;
+	overflow-x: hidden;
+}
+
+/* Navigation */
+nav {
+	font-size: clamp(0.95rem, 1.5vw, 1.375rem);
+	backdrop-filter: blur(12px);
+	-webkit-backdrop-filter: blur(12px);
+	background-color: rgba(18, 18, 18, 0.25);
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: clamp(0.5rem, 2vw, 1.5rem);
+	padding: 0.6rem 1rem;
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 999;
+}
+
+nav a {
+	text-decoration: none;
+	color: #f4f4f4;
+	padding: 0.25rem 0.5rem;
+}
+
+/* Hero section (#home.heroSec) */
+.heroSec {
+	position: relative;
+	width: 100%;
+	overflow: hidden;
+}
+
+#imgBg img,
+#imgFg img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+#imgBg img {
+	position: relative;
+	z-index: 1;
+}
+
+#title h1 {
+    color: #071426;
+	font-family: "Boldonse", system-ui, sans-serif;
+	font-size: clamp(2.5rem, 12vw, 12.5rem);
+	line-height: 0.95;
+	text-align: center;
+	width: 100%;
+	position: absolute;
+	top: clamp(4rem, 9vw, 6rem);
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 2;
+	padding: 0 1rem;
+    filter: drop-shadow(5px 5px 5px rgb(0, 0, 0));
+}
+
+#imgFg img {
+    filter: drop-shadow(0px 50px 40px rgb(0, 0, 0));
+	position: absolute;
+	inset: 0;
+	z-index: 3;
+	pointer-events: none;
+}
+
+/* About section (#about) */
+#about {
+	margin: clamp(3rem, 10vw, 12.5rem) auto;
+	padding: 0 clamp(1.25rem, 5vw, 4rem);
+	max-width: 1200px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: clamp(2rem, 5vw, 4rem);
+}
+
+#img {
+	flex: 1 1 260px;
+	display: flex;
+	justify-content: center;
+}
+
+#img img {
+	width: 100%;
+	max-width: 400px;
+	height: auto;
+	display: block;
+}
+
+#aboutme {
+	flex: 1 1 320px;
+}
+
+#aboutme h1 {
+	font-size: clamp(2rem, 4vw, 3.125rem);
+	text-align: center;
+	margin-bottom: 1rem;
+}
+
+#aboutme p {
+	font-size: clamp(1.05rem, 1.8vw, 1.5625rem);
+	line-height: 1.5;
+	text-align: center;
+}
+
+/* Works section (#works) */
+#works {
+	margin: clamp(3rem, 10vw, 12.5rem) auto;
+	padding: 0 clamp(1.25rem, 5vw, 4rem);
+	max-width: 1200px;
+}
+
+#projects h1 {
+	font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+	text-align: center;
+	margin-bottom: 1.5rem;
+}
+
+#scrnshtofmyprjcts {
+	text-align: center;
+}
+
+#scrnshtofmyprjcts a {
+	color: #121212;
+	font-size: clamp(1rem, 1.5vw, 1.25rem);
+}
+
+/* Links section (#links) */
+#links {
+	margin: clamp(3rem, 10vw, 12.5rem) auto clamp(3rem, 8vw, 6rem);
+	padding: 0 clamp(1.25rem, 5vw, 4rem);
+	max-width: 1200px;
+	text-align: center;
+}
+
+#instagram h1 {
+	font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+	margin-bottom: 1rem;
+}
+
+#instagram a {
+	color: #121212;
+	font-size: clamp(1rem, 1.5vw, 1.25rem);
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+	#about {
+		flex-direction: column;
+		text-align: center;
+	}
+}
